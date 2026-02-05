@@ -1,0 +1,16 @@
+.text {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: 1rem;
+	font-family: poppins;
+}
+
+#name {
+	font-size: 3rem;
+	font-weight: 600;
+}
+#abt {
+	font-size: 1.5rem;
+	font-weight: 400;
+}
